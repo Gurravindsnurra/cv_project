@@ -1,5 +1,6 @@
 
 :root{
+    /* colors */
     --sidebar_color: #509b74;
     --sidebar_info_color: #468162;
     --header_color: #aec759;
@@ -7,9 +8,17 @@
     --main_info: #5e97a0;
     --box_info_color:#4c7b82; 
     --background_color_site: #535656;
+    --text_color: #000000;
+    /* fonts */
+    --font: "Original Surfer", sans-serif;
+    --header_font: "Bubblegum Sans", sans-serif;
 }
 
 /* #4c7b82 */
+
+body {
+    font-family: var(--font);
+}
 
 .wrapper {
     display: flex;
@@ -35,6 +44,7 @@
     background-color: var(--sidebar_color);
     /* border-radius: 4px; */
     align-items: flex-end;
+    
 }
 
 .sidebar_info{
@@ -45,6 +55,7 @@
     background-color: var(--sidebar_info_color);
     border: solid 1px black;
     scale: 1;
+    color:var(--text_color);
 }
 
 .sidebar_info:hover{
@@ -68,6 +79,7 @@ header{
     padding-left: 1rem;
     padding-right: 1rem;
     /* border-radius: 4px; */
+    color: var(--text_color);
 }
 
 h1{
@@ -77,6 +89,8 @@ h1{
     background-color: var(--h1_color);
     border: solid 1px black;
     /* max-width: 30rem; */
+    font-family: var(--header_font);
+    font-size: 3.5rem;
 }
 
 .profilepicture{
@@ -98,6 +112,7 @@ h1{
     margin-bottom: 3rem;
     border: solid 1px black;
     scale: 1;
+    color: var(--text_color);
 }
 
 .box_info:hover{
@@ -120,6 +135,7 @@ footer{
 }
 
 .om_sidan{
+    margin-top: 4rem;
     text-decoration: none;
     color: black;
     font-size: 1rem;
