@@ -31,7 +31,6 @@ body {
     max-width: 70rem;
     margin-left: auto;
     margin-right: auto;
-   
 }
 
 .sidebar {
@@ -91,6 +90,11 @@ h1{
     /* max-width: 30rem; */
     font-family: var(--header_font);
     font-size: 3.5rem;
+    word-wrap: break-word;
+}
+
+h2{
+    word-wrap: break-word;
 }
 
 .profilepicture{
@@ -143,6 +147,19 @@ footer{
 }
 
 .om_sidan:hover{
+    scale: 1.3;
+    transition: 0.5s;
+}
+
+.main_sidan{
+    margin-top: 13rem;
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+    scale: 1;
+}
+
+.main_sidan:hover{
     scale: 1.3;
     transition: 0.5s;
 }
